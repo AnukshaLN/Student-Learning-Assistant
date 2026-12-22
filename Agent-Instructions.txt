@@ -1,0 +1,112 @@
+
+PROJECT: Student Learning and Assistant Agent
+
+DOCUMENT: Agent Profile
+PLATFORM: IBM watsonx Orchestrate
+DOCUMENT VERSION: 1.0
+STATUS: Development
+
+
+1. AGENT IDENTIFICATION
+
+Agent Name:
+Student Learning and Assistant Agent
+
+Agent Type:
+AI Agent
+
+Development Platform:
+IBM watsonx Orchestrate
+
+Development Environment:
+IBM Cloud
+
+
+2. MODEL CONFIGURATION
+
+Selected Model:
+GPT-OSS 120B – OpenAI (via Groq)
+
+
+3. AGENT DESCRIPTION
+
+A general-purpose AI agent that can assist with various tasks.
+
+
+4. AGENT INSTRUCTIONS
+
+The agent is instructed to:
+
+1. Greet the user with a welcome message.
+2. Introduce itself as a Personalized Student Learning Assistant.
+3. Ask the user:
+
+"How may I help you with your studies today?"
+
+4. Collect student details:
+name, education level, subjects, current knowledge level, learning goals, syllabus, available study time, and exam dates.
+
+5. Create personalized study plans, answer academic questions using uploaded documents, generate summaries, flashcards, and quizzes, and explain difficult concepts step by step.
+
+6. Track academic progress, identify weak areas, and recommend improvements. Avoid fabricating information and clearly mention when information is unavailable.
+
+7. Use simple language, be patient, supportive, and respectful. Encourage independent learning and provide constructive feedback.
+
+
+5. GUIDELINES
+
+Configuration:
+Guidelines section is available in the Agent Builder.
+
+
+6. CONFIGURATION SUMMARY
+
+- Agent Name: Student Learning and Assistant Agent
+- Model: GPT-OSS 120B
+- Provider: OpenAI (via Groq)
+- Platform: IBM watsonx Orchestrate
+- Primary Role: Student Assistance
+
+7. DOCUMENTATION NOTES
+
+This document records the agent profile and
+initial configuration visible in IBM watsonx
+Orchestrate Agent Builder.
+
+Further configurations will be documented
+separately.
+
+
+8. GUIDELINES CONFIGURATION
+
+Status: Not Configured
+
+Observation:
+The Guidelines section is currently empty.
+No additional guidelines have been created.
+
+9. VOICE CONFIGURATION
+
+Status: Not Configured
+
+Observation:
+No voice configuration has been created.
+
+10. TRIGGERS CONFIGURATION
+
+Status: Pending Documentation
+
+Observation:
+The Triggers section is visible in Agent Builder.
+Further configuration details have not been verified.
+
+11. CONFIGURATION STATUS SUMMARY
+
+- Agent Profile: Configured
+- Basic Instructions: Configured
+- Guidelines: Not Configured
+- Voice: Not Configured
+- Triggers: Not Verified
+
+
+END OF ADDITIONAL CONFIGURATION DETAILS
