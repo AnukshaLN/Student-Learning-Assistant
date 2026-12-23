@@ -1,0 +1,29 @@
+Problem Statement 4: Personalized Student Learning and Academic Assistant 
+Agent 
+
+Domain: Education & Learning 
+
+- The Challenge
+Students have different learning speeds, knowledge levels, and academic 
+requirements. They often struggle to identify relevant study materials, understand 
+complex concepts, prepare for examinations, and clarify doubts. Traditional learning 
+platforms frequently provide standardised content without adapting to individual 
+learning needs. 
+
+- The Objective
+Develop an Agentic AI-powered Student Learning Assistant that personalises learning 
+experiences, provides academic support, generates study materials, and helps 
+students monitor their learning progress. 
+
+- Five Key Features
+1. Personalised Learning Plans: Create study schedules based on the student's 
+syllabus, learning goals, available time, and performance. 
+2. Document-Based Learning: Use RAG to answer questions from uploaded 
+textbooks, notes, PDFs, and academic materials. 
+3. Automatic Study Material Generation: Generate summaries, flashcards, 
+practice questions, and concept explanations. 
+4. Intelligent Doubt Resolution: Provide step-by-step explanations and 
+recommend relevant learning resources. 
+5. Academic Progress Monitoring: Track completed topics, quiz scores, weak 
+areas, and learning milestones. 
+- Tech Stack (Mandatory): IBM watsonx Orchestrate + IBM Cloud + IBM Granite
